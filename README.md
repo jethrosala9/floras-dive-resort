@@ -27,9 +27,4 @@ For VS Code, you can also use the **Live Server** extension and run the folder l
 
 ## Notes
 
-This is a redesign concept. Replace the placeholder Unsplash images with real resort photos for the final production version.
-
-
-## Gallery update
-
-The gallery is now grouped into pressable categories. Each category opens a Messenger-style image collection with thumbnails, a large preview, previous/next controls, keyboard navigation, and an overlay close action.
+This is a redesign concept.
